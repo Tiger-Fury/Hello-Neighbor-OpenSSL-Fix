@@ -15,5 +15,10 @@
       "sha256": "f85af01776718fada6c3fb555b47d85239c3e81e0221f4af479983e5afa85776",
       "architecture": "x64 DLL"
     }
+  },
+  "gameplayValidation": {
+    "status": "passed",
+    "evidence": "User confirmed the ASI was tested in-game and works correctly",
+    "date": "2026-12-06"
   }
 }

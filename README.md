@@ -6,7 +6,7 @@ Repairs the old OpenSSL SHA-1 implementation embedded in the inspected Steam bui
 
 ## Download
 
-Download the ASI package from [Releases](https://github.com/Tiger-Fury/Hello-Neighbor-OpenSSL-Fix/releases). Version 0.1.0 is a prerelease: synthetic validation passed; in-game ASI validation is pending.
+Download the ASI package from [Releases](https://github.com/Tiger-Fury/Hello-Neighbor-OpenSSL-Fix/releases). Version 0.1.0 passed synthetic validation and was confirmed working in-game by the user.
 
 ## Install
 
@@ -39,7 +39,7 @@ Other editions/revisions are untested. The plugin uses module-relative addresses
 
 ## Validation and diagnosis
 
-Compiled for x64 with a static C++ runtime. A synthetic image harness verified the exact two-byte change, repeated-call handling, changed-code rejection, changed-version rejection, bounds and null inputs. Neither the game nor the downloaded ASI loader was executed by the build tools. Real-game testing is pending.
+Compiled for x64 with a static C++ runtime. A synthetic image harness verified the exact two-byte change, repeated-call handling, changed-code rejection, changed-version rejection, bounds and null inputs. Neither the game nor the downloaded ASI loader was executed by the build tools. The user subsequently tested the ASI in-game and confirmed it works correctly.
 
 The plugin exports InitializeASI and GetFixStatus. Debug output reports whether the repair was applied. Status values: 1 applied, 2 already repaired, 3 unsupported image, 4 memory protection failure, 5 final protection/cache operation failure.
 
@@ -58,4 +58,4 @@ Source is included in Source/. Build using Source/build.cmd with Visual Studio C
 - Loader: [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader), ThirteenAG and contributors. Official x64 release v10.1.2, included as winmm.dll. Its MIT license is included separately.
 - Background: [Intel's OpenSSL SHA crash explanation](https://www.intel.com/content/www/us/en/developer/articles/troubleshooting/openssl-sha-crash-bug-requires-application-update.html).
 
-This is an unofficial community test fix, not affiliated with the game developer or publisher.
+This is an unofficial community fix, not affiliated with the game developer or publisher.
