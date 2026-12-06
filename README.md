@@ -2,6 +2,8 @@
 
 **Made by Tiger Fury**
 
+![Hello Neighbor artwork](assets/hello-neighbor.webp)
+
 Repairs the old OpenSSL SHA-1 implementation embedded in the inspected Steam build of Hello Neighbor. The broken routine overwrites RAX, which it later uses to restore saved registers and the stack. This ASI applies the two-instruction correction published by OpenSSL, using R8 for the next-input pointer instead.
 
 ## Download
