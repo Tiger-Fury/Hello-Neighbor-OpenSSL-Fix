@@ -1,0 +1,19 @@
+{
+  "gameExecuted": false,
+  "loaderExecuted": false,
+  "syntheticHarness": "passed",
+  "modifiedGameBytes": 2,
+  "loader": "ThirteenAG Ultimate ASI Loader v10.1.2 x64",
+  "files": {
+    "HelloNeighborOpenSSLFix.asi": {
+      "bytes": 104960,
+      "sha256": "cbb2c82ef1f60505428cf059fc57598130d50e35889b711ae6bf41f270f9b0a1",
+      "architecture": "x64 DLL"
+    },
+    "winmm.dll": {
+      "bytes": 2558176,
+      "sha256": "f85af01776718fada6c3fb555b47d85239c3e81e0221f4af479983e5afa85776",
+      "architecture": "x64 DLL"
+    }
+  }
+}
